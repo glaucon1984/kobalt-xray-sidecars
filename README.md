@@ -18,8 +18,10 @@ X-Ray is a Lua plugin by Dave Allie ([daveallie/kobalt-plugins](https://github.c
 | Richard Morgan, *Carbono modificado* (in Spanish) | Spanish translation, ebook | 44 | 283 |
 | Richard Morgan, *Ángeles rotos* (in Spanish) | Spanish translation, ebook | 43 | 267 |
 | Richard Morgan, *Furias desatadas* (in Spanish) | Spanish translation, ebook | 51 | 339 |
+| Neal Stephenson, *Snow Crash* | Penguin ebook, 2022 edition | 71 | 294 |
+| Neal Stephenson, *Snow Crash* (in Spanish, `snow-crash-es`) | Spanish translation by Juanma Barranquero, ebook | 71 | 281 |
 
-The three Gibson files were reviewed for spoiler timing and tried on an e-reader. The three Liu Cixin files and the three Morgan files, with cards in Spanish, and the Ruocchio file are not reviewed: a model wrote them and only a sample of cards was read against the books (see [How these files were made](#how-these-files-were-made)). The last two Liu Cixin books have no numbered chapters, so their long sections are cut into parts of about 4,500 words, and facts are placed by part.
+The three Gibson files were reviewed for spoiler timing and tried on an e-reader. The three Liu Cixin files and the three Morgan files, with cards in Spanish, the Ruocchio file and the two Stephenson files are not reviewed: a model wrote them and only a sample of cards was read against the books (see [How these files were made](#how-these-files-were-made)). The last two Liu Cixin books have no numbered chapters, so their long sections are cut into parts of about 4,500 words, and facts are placed by part. The Spanish *Snow Crash* was not written from the Spanish book: it is the English file adapted to the translation, which has the same 71 chapters and renames most of what a reader would press (T.A. for Y.T., Cuervo for Raven, la Almadía for the Raft).
 
 Entries are people, AIs and other named entities, plus the invented vocabulary, places and organisations of the setting. The files are in [`sidecars/`](sidecars/), each as a pair:
 
@@ -81,7 +83,9 @@ The result is clearly rougher than the reviewed files in `sidecars/`: expect som
 
 They were written with an AI assistant (Claude), not by hand and not from memory of the novels. For each Gibson book, readers went through every chapter in full and logged who appears, under which names, and what the chapter reveals; a writer then composed the entries from those logs, placing each fact at the chapter whose text states it; the result was reviewed for spoiler timing and tried with the real plugin at several positions. Mistakes are still possible: corrections are welcome as issues or pull requests against the `.source.json` files.
 
-The Liu Cixin, Ruocchio and Morgan files were made a cheaper way: `xraygen` with a local model wrote the notes on each chapter, and one writer (Claude Sonnet 5.5) composed the entries from those notes and from the book, and ran a set of checks on its own file. I checked the builds and read the main characters' cards at several points and at the end against the books, and had the faults I found corrected; nobody has reviewed every card. The first book's file was made before the checks on relationship wording, so some of its relationships may read stale late in the book.
+The Liu Cixin, Ruocchio and Morgan files, and the English *Snow Crash*, were made a cheaper way: `xraygen` with a local model wrote the notes on each chapter, and one writer (Claude Sonnet 5.5) composed the entries from those notes and from the book, and ran a set of checks on its own file. I checked the builds and read the main characters' cards at several points and at the end against the books, and had the faults I found corrected; nobody has reviewed every card. The first book's file was made before the checks on relationship wording, so some of its relationships may read stale late in the book.
+
+The Spanish *Snow Crash* was adapted from the English source rather than written again: the same writer kept every entry's chapters and structure, looked up in the translation's text what the translator calls each person and term, and rewrote the cards in Spanish with those names. Thirteen entries have no card there because the translation gives the term an ordinary word; the names follow the ebook's own spellings, misprints included, so that a press matches. It was checked the same way as the others and is likewise not reviewed card by card.
 
 ## Licences and credits
 
